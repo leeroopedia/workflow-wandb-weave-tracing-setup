@@ -1,0 +1,34 @@
+# Weave Tracing Setup - Default Configuration
+#
+# Configure the tracing workflow parameters here.
+# Override values via CLI flags or environment variables.
+
+# Weave project settings
+project:
+  # W&B project name. Format: "entity/project" or just "project"
+  # If only project name is given, defaults to your W&B default entity.
+  name: "weave-tracing-demo"
+
+# Tracing settings
+tracing:
+  # Fraction of calls to trace (0.0 to 1.0). Use < 1.0 for high-throughput.
+  sample_rate: 1.0
+
+  # Whether to capture source code for traced ops.
+  enable_code_capture: true
+
+# Object publishing settings
+publishing:
+  # Whether to publish traced ops to the Weave backend.
+  enabled: true
+
+  # Default name prefix for published objects.
+  name_prefix: ""
+
+# Logging settings
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+
+  # Log format string
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
